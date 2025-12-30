@@ -1,0 +1,7 @@
+BOT_TOKEN=123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ
+USE_REDIS=true
+REDIS_HOST=redis
+REDIS_PORT=6379
+REDIS_DB=0
+SENTRY_DSN=https://your-sentry-dsn.ingest.sentry.io/project_id
+ENVIRONMENT=production

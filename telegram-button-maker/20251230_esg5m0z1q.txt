@@ -1,0 +1,15 @@
+
+---
+
+#### 📄 `PRIVACY.md`
+```markdown
+# Privacy Policy
+
+This bot does **not** collect or store personal data permanently.
+
+- Button configurations are kept **only during your active session**
+- All data is **automatically deleted after 1 hour of inactivity**
+- No logs, analytics, or third-party sharing
+- Source code is open for public audit
+
+Contact: your-email@example.com
